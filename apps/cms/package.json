@@ -36,7 +36,7 @@
   "devDependencies": {
     "@types/mdast": "^4.0.4",
     "@types/node": "^26.6.5",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "cms-types": "workspace:*",
     "mdast-util-from-markdown": "^2.1.0",
